@@ -57,7 +57,7 @@ This skill handles the **Figma → code** direction and is framework-agnostic. I
 Install into Claude Code with [`skills`](https://www.npmjs.com/package/skills):
 
 ```bash
-npx skills add galsealove/figma-screen-blueprint -s figma-screen-blueprint -a claude-code -g
+npx skills add appgalpi/figma-screen-blueprint -s figma-screen-blueprint -a claude-code -g
 ```
 
 The `-g` flag installs globally (`~/.claude/skills/`); drop it to install into the current project (`.claude/skills/`).
@@ -144,7 +144,7 @@ Released under the terms in [LICENSE](LICENSE).
 [`skills`](https://www.npmjs.com/package/skills)로 Claude Code에 설치합니다.
 
 ```bash
-npx skills add galsealove/figma-screen-blueprint -s figma-screen-blueprint -a claude-code -g
+npx skills add appgalpi/figma-screen-blueprint -s figma-screen-blueprint -a claude-code -g
 ```
 
 `-g` 플래그는 전역(`~/.claude/skills/`)에 설치합니다. 빼면 현재 프로젝트(`.claude/skills/`)에 설치됩니다.
